@@ -1,5 +1,9 @@
 # 💫 About Me:
-Software QA | 4+ years in Manual Testing | Expanding into Automation Testing with Playwright & TypeScript
+Software Quality Assurance Engineer with 4 years of experience in manual testing and a growing focus on test automation.
+
+Currently building automation projects with Playwright and TypeScript while strengthening skills in automation frameworks, clean test architecture, and modern QA practices.
+
+I enjoy learning new technologies and creating maintainable test solutions that improve software quality.
 
 
 ## 🌐 Socials:
